@@ -114,7 +114,7 @@ Manuscript under review at *The Journal of Nutrition*.
 :::
 
 ::: {.apa-reference}
-Rogers, A. H., Fligelman, S. J., Pester, B. D., Pielech, M., Klages, K. L., **Mahpouya, F.**, Nikolaev, A., Groenewald, C. B., Ketterl, T. G., Bevers, L. M., Dietel, K. \& Palermo, T. M. (2026). Pain management and opioid use in adolescents and young adults with cancer: a qualitative analysis of patient and caregiver experiences. Manuscript under review at *Supportive Care in Cancer*.
+Rogers, A. H., Fligelman, S. J., Pester, B. D., Pielech, M., Klages, K. L., **Mahpouya, F.**, Nikolaev, A., Groenewald, C. B., Ketterl, T. G., Bevers, L. M., Dietel, K. \& Palermo, T. M. (2026). Pain management and opioid use in adolescents and young adults with cancer: a qualitative analysis of patient and caregiver experiences. Manuscript under revision for *Supportive Care in Cancer*.
 :::
 
 ### Working Papers
